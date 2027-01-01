@@ -1,0 +1,27 @@
+A mezőváros (latinul oppidum, v. oppidium) a terület földesura által kiváltságokkal felruházott település volt a történelmi Magyarországon. A kiváltságok konkrét tartalma, kiterjedése minden esetben egyedileg alakult ki, a földesúr döntésétől, illetve az általa a közösséggel kötött megállapodástól függött, így egységes mezővárosi jogállásról nem beszélhetünk, annak ellenére, hogy néhány alapvető kiváltságot szinte minden mezőváros megszerzett. A legfontosabb, tulajdonképpen a mezővárosi rangot biztosító kiváltság a vásártartási jog volt. A mezőváros elnevezés arra utal, hogy e településeknek nem volt joguk városfalat építeni, így általában a nyílt mezőn álltak a falvakhoz hasonlóan, esetleg palánkkal vagy földsánccal kerítették őket.
+A mezővárosok – a szabad királyi városoktól eltérően – nem voltak függetlenek a nemesi vármegyétől, így feudális kötöttségeik a szabad királyi városokénál erősebbek voltak. Általában a legnagyobb szabadságot azok a mezővárosok élvezték, melyeknek földesura maga a király – illetve a török idők után a kamara – volt, de kedvező helyzetben voltak az egyházi vagy világi nagybirtokosok mezővárosai is. Ezzel szemben a köznemesi birtokban lévő mezővárosok általában sokkal kevesebb kiváltságot szereztek, helyzetük gyakran alig különbözött a jobbágyfalvakétól.
+A mezővárosok lakosságuk foglalkozása és életvitele tekintetében nagyon sokfélék voltak, némelyikük szélsőségesen specializálódott egy-egy tevékenységtípusra (bortermelés, távolsági kereskedelem, külterjes állattartás stb.), de legnagyobb részük lényegében mezőgazdasági település volt, amely csupán kisebb vonzáskörzetben töltött be kereskedelmi funkciókat. A mezővárosok általánosságban átmeneti településtípust képeznek a "polgári" városok és a jobbágyfalvak között.
+
+A mezővárosok története
+A 14–15. század fordulóján vált külön egymástól a szabad királyi városok és a mezővárosok csoportja.
+A mezővárosok a középkori településhálózat kialakulásában, vonzáskörzetük gazdasági életének szervezésében jelentős szerepet játszottak. Lakóik főleg mezőgazdasággal foglalkoztak. Kézművesiparuk általában alacsony színvonalon állt, mivel ezt csak a földművesmunka természetes ritmusa által megengedett időszakokban űzték, kiegészítő jelleggel. Csak a feudális korszak utolsó időszakában jöttek létre mezővárosi céhek.
+Bizonyos időszakokban a mezővárosok száma gyorsan növekedett, mint például Hunyadi Mátyás alatt vagy a 18. században, az országnak a török alóli felszabadulása után. Más időkben, mint a török hódoltság alatt a mezővárosok jelentős része elvesztette kiváltságait vagy el is pusztult, azonban főleg az Alföldön számos mezőváros fejlődésnek indult (például Debrecen). A hász-birtoknak minősülő mezővárosok a török időkben bizonyos jólétet élveztek és a többi településhez képest komoly fejlődési előnyre tettek szert. 1828-ban a Magyar Királyságban 692 mezőváros létezett.
+Jellegzetes mezővárosi lakosságnak számítottak az alföldi civisek, akik átmenetet képeztek a parasztság és a polgárság között, köztük sok jómódú iparos is volt.
+A feudalizmus 19. századi felszámolásával a mezővárosi jogállás tartalmának nagy részét elvesztette, majd 1871 után a közigazgatás átszervezésével, a polgári közigazgatás megteremtésével a mezővárosi rang végleg megszűnt, bár az egykori mezővárosok címként még másfél évtizedig (1886-ig) használhatták e megjelölést. Legnagyobb részük az új jogi kategóriák közül nagyközséggé alakult, kisebb részükből rendezett tanácsú város lett, míg egyes sikeres mezővárosokból törvényhatósági jogú város lett. Másfelől a legkisebbek közül sok még a községi közigazgatási feladatok önálló vitelére sem volt képes, ezek kisközséggé alakultak.
+
+Források
+Bácskai Vera – Nagy Lajos: Piackörzetek, piacközpontok és városok Magyarországon 1828-ban. Budapest: Akadémiai. 1984.  ISBN 963-05-3173-9  
+Orosz István: Hegyaljai mezővárosok társadalma a 17. században.  1960.  = Agrártörténeti tanulmányok,   
+Pomogyi László: Magyar alkotmány- és jogtörténeti kéziszótár. Budapest: Mérték. 2008.  ISBN 978-963-9889-23-1  
+
+További információk
+Makkai László 1961: A magyar városfejlődés történetének vázlata. In: Vidéki városaink, szerk. Borsos József. Budapest.
+Bácskai Vera 1965: Magyar mezővárosok a XV. században. Budapest.
+Szabó István 1966: A falurendszer kialakulása Magyarországon a IX–XV. században. Budapest.
+Ladányi Erzsébet 1980: Libera villa–oppidum–civitás. Történelmi Szemle 23.
+Mezőváros, reformáció és irodalom, 16-18. század; szerk. Szabó András; Universitas, Bp., 2005 (Historia litteraria)
+Mezővárosaink jogélete a 18-19. században; szerk. Homoki-Nagy Mária; Pólay Elemér Alapítvány, Szeged, 2010 (A Pólay Elemér Alapítvány könyvtára)
+Szilágyi Miklós: Mezőváros és paraszti kultúra. Történeti-néprajzi dolgozatok az alföldi mezővárosokról; Nagykun Hagyományőrző Társulás, Kisújszállás, 2012
+Gulyás László Szabolcs: Mezővárosi önkormányzat a középkori Hegyalján; Magyar Nemzeti Levéltár, Bp., 2017
+Lakatos Bálint: Mezővárosi oklevelek. Települési önkormányzat és írásbeliség a késő középkori Magyarországon, 1301–1526; MTA BTK TTI, Bp., 2019 (Magyar történelmi emlékek. Adattárak)
+Orosz István: Tanulmányok az Alföld mezőgazdaságáról; DE Történelmi Intézet, Debrecen, 2020 (Speculum historiae Debreceniense)

@@ -1,0 +1,41 @@
+A timidin (jele dT vagy dThd, más néven dezoxitimidin, dezoxiriboziltimin vagy timin dezoxiribozid) pirimidin-dezoxinukleozid. Ez felel meg a DNS T nukleozidjának, mely a dezoxiadenozinnal van párban a kétszálú DNS-ben. A sejtek G1/korai S fázisba való szinkronizálására használatos. A „dezoxi-” előtagot gyakran elhagyják, mivel nincs timinnukleotid-prekurzor az RNS-szintézisben.
+
+A timidint használata növekedése előtt, melyet az azidotimidin antiretrovirális szer termelése okozott, nagyrészt heringspermából termelték. A timidin a DNS mellett a tRNS T-ciklusában is előfordul.
+
+Szerkezet, tulajdonságok
+
+A dezoxitimidin dezoxiribózból (pentóz) áll, mely a timinhez, egy pirimidin-nukleobázishoz csatlakozik.
+
+1, 2 vagy 3 foszfátcsoporttal foszforilálható, ezek terméke a dezoxitimidin-mono-, -di-, illetve a -trifoszfát (dTMP, dTDP, illetve dTTP).
+
+Szilárd halmazállapotban kis fehér kristályokat alkot vagy por. Moláris tömege 242.229 g/mol, olvadáspontja 185 °C. Normál körülmények közt nagyon stabil.
+
+A dezoxitimidin nem mérgező, és a DNS négy nukleozidjának egyikeként természetesen előforduló vegyület, mely minden élőlényben és DNS-vírusban megtalálható. Az RNS-ben a timidin helyén uridin (ribózhoz csatlakozó uracil) van. Az uracil kémiailag hasonlít a timinre, melynek további neve 5-metiluracil is. Mivel a timinnukleotidok a DNS prekurzorai, de nem az RNS-éi, a „dezoxi-” előtag gyakran kimarad, vagyis a dezoxitimidin gyakran timidinként szerepel.
+
+A timidin a kémiai teratogének listáján szerepel.
+
+Származékok
+
+A jód-dezoxiuridin radioaktivitásra érzékenyít, és növeli az ionizáló sugárzás okozta DNS-károsodást.
+
+Az azidotimidin (AZT) a HIV-fertőzés kezelésében használatos, mivel reverztranszkriptáz-gátló, akadályozva a HIV replikációs ciklusát.
+
+A radioaktív anyaggal, például tríciummal (3H-TdR) jelölt timidin (TdR) gyakran használatos sejtproliferációs assay-kben. A timidin az osztódó sejtekbe kerül, ennek mértéke, mely szcintillációs számlálóval mérhető, egyenesen arányos a sejtosztódás mértékével. Így például a limfocita-proliferáció is mérhető limfoproliferatív rendellenességek diagnózisához.
+
+A bróm-dezoxiuridin gyakran használatos osztódó sejtek észlelésére élő szövetekben.
+
+Az 5-etinil-2’-dezoxiuridin szintén bekerül az osztódó sejtek DNS-ébe, és sejttenyészetben vagy élő szövetekben lévő DNS-szintézis mérésére használható. Klikk-kémia használatával fluoreszcens azid kötésével szemléltethető, ami kevésbé erős, mint a BrdU antitestek epitópjának kimutatása.
+
+Az edoxudin vírusellenes szer.
+
+A telbivudin (β-l-2’-dezoxitimidin, LdT) a timidin módosítatlan l-enantiomerje krónikus hepatitis B-re.
+
+A timidinfelesleg és a mutációk kapcsolata
+
+A T4 bakteriofág növekedése során a megnövekedő timidinmennyiség növeli a mutációk számát. A timidinhiány is növeli a mutáció mértékét. A Saccharomyces cerevisiae timidin-auxotrófját is különböző timidinszintek mellett vizsgálták kutatók. A sok timidin mutagén és rekombinogén volt, a kevés bár rekombinogén volt, de kevésbé mutagén.
+
+Jegyzetek
+
+Fordítás
+
+Ez a szócikk részben vagy egészben a Thymidine című angol Wikipédia-szócikk ezen változatának fordításán alapul. Az eredeti cikk szerkesztőit annak laptörténete sorolja fel. Ez a jelzés csupán a megfogalmazás eredetét és a szerzői jogokat jelzi, nem szolgál a cikkben szereplő információk forrásmegjelöléseként.
